@@ -1,0 +1,6 @@
+module:edu.tamu.project2
+edu.tamu
+edu.tamu.db
+edu.tamu.model
+edu.tamu.pages
+edu.tamu.pages.manager
